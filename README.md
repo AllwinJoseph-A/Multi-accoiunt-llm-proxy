@@ -25,13 +25,6 @@ A local reverse proxy that sits between an LLM client (like OpenCode) and an ups
 
 Point your LLM client (OpenCode, or curl) to `http://127.0.0.1:8000`.
 
-Example using cURL:
-```bash
-curl -X POST http://127.0.0.1:8000/v1/chat/completions \
-  -H "Content-Type: application/json" \
-  -d '{"model": "gpt-3.5-turbo", "messages": [{"role": "user", "content": "Hello!"}], "stream": true}'
-```
-
 The proxy will automatically select an available account, inject its token, and stream the response back.
 
 ## Features
